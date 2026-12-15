@@ -8,7 +8,7 @@
 <html class="dark" lang="zh-Hant"><head>
 <meta charset="utf-8"/>
 <!-- TODO-1 瀏覽器分頁標題：換成你的店名 -->
-<title>十二席拉麵</title>
+<title>深夜韓式石鍋拌飯</title>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <meta content="mobile_tab" name="shell-type"/>
 <style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style>
@@ -41,7 +41,7 @@ tailwind.config = {darkMode: "class", theme: {extend: {colors: {"error-container
 
 <body id="top" class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen">
 <header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-3"><!-- TODO-2 左上角店名（短名稱）；右上角小圖換掉 images/logo.png 即可 -->
-<span class="font-headline-lg text-primary">十二席</span><span class="text-body-md text-on-surface-variant">首頁</span></div>
+<span class="font-headline-lg text-primary">深夜韓式石鍋拌飯</span><span class="text-body-md text-on-surface-variant">首頁</span></div>
 <!-- 【W13】電腦版（寬度 768px 以上）才出現的上方選單 -->
 <nav class="hidden md:flex items-center gap-6 text-body-md text-on-surface-variant" aria-label="主選單">
   <a class="hover:text-primary" href="#menu">招牌菜單</a>
@@ -70,11 +70,11 @@ tailwind.config = {darkMode: "class", theme: {extend: {colors: {"error-container
 <!-- Store Title & Subtitle -->
 <!-- TODO-3 主標題與標語 -->
 <h1 class="font-headline-xl-mobile text-primary mb-space-xs tracking-tight drop-shadow-[0_2px_10px_rgba(255,193,149,0.2)]" style="font-size: 64px; line-height: 1.1;">十二席拉麵</h1>
-<p class="font-headline-md text-on-surface-variant max-w-xs mb-space-md italic">台中巷弄裡只有 12 個座位的深夜拉麵店</p>
+<p class="font-headline-md text-on-surface-variant max-w-xs mb-space-md italic">台中巷弄裡的深夜韓式料理小店</p>
 <!-- Map Navigation Button -->
 <!-- 【W12-②】原本按下去只會跳提示（alert），改成真的打開 Google 地圖 -->
 <!-- TODO-4 地圖：把 query= 後面換成你的地址（TODO-7 的地址也要一起改） -->
-<a class="flex items-center justify-center gap-2 w-full md:w-auto py-3.5 px-space-md rounded-xl bg-primary text-on-primary font-body-lg font-medium shadow-md hover:bg-primary-container transition-all active:scale-[0.98]" href="https://www.google.com/maps/search/?api=1&query=台中市西區精誠路12巷12號" target="_blank" rel="noopener">
+<a class="flex items-center justify-center gap-2 w-full md:w-auto py-3.5 px-space-md rounded-xl bg-primary text-on-primary font-body-lg font-medium shadow-md hover:bg-primary-container transition-all active:scale-[0.98]" href="https://www.google.com/maps/search/?api=1&query=臺中市沙鹿區北勢里北英路150號" target="_blank" rel="noopener">
 <span class="material-symbols-outlined">map</span>
 <span>開啟地圖導航</span>
 </a>
@@ -96,7 +96,7 @@ tailwind.config = {darkMode: "class", theme: {extend: {colors: {"error-container
             NT$ 320
           </div>
 </div>
-<h3 class="font-headline-md text-on-surface mb-1">琥珀特濃豚骨拉麵</h3>
+<h3 class="font-headline-md text-on-surface mb-1">韓式烤肉石鍋拌飯</h3>
 <p class="text-body-md text-on-surface-variant">12小時慢熬濃醇豚骨，炙燒叉燒、特製溏心蛋。</p>
 </div>
 <!-- Item 2 -->
@@ -107,7 +107,7 @@ tailwind.config = {darkMode: "class", theme: {extend: {colors: {"error-container
             NT$ 360
           </div>
 </div>
-<h3 class="font-headline-md text-on-surface mb-1">黑蒜香油極濃拉麵</h3>
+<h3 class="font-headline-md text-on-surface mb-1">韓式海鮮石鍋拌飯</h3>
 <p class="text-body-md text-on-surface-variant">手作黑蒜油交織濃厚豚骨，香氣層次深邃。</p>
 </div>
 <!-- Item 3 -->
@@ -118,7 +118,7 @@ tailwind.config = {darkMode: "class", theme: {extend: {colors: {"error-container
             NT$ 350
           </div>
 </div>
-<h3 class="font-headline-md text-on-surface mb-1">山椒辛味噌拉麵</h3>
+<h3 class="font-headline-md text-on-surface mb-1">韓式辣味石鍋拌飯</h3>
 <p class="text-body-md text-on-surface-variant">特選青花椒與赤味噌，溫潤辛香暖胃。</p>
 </div>
 </div>
@@ -158,7 +158,7 @@ tailwind.config = {darkMode: "class", theme: {extend: {colors: {"error-container
 </div>
 <div>
 <h3 class="font-body-lg font-medium text-on-surface">店鋪地址</h3>
-<p class="text-body-md text-on-surface-variant">台中市西區精誠路 12 巷 12 號</p>
+<p class="text-body-md text-on-surface-variant">433臺中市沙鹿區北勢里北英路150號</p>
 </div>
 </div>
 </section>
